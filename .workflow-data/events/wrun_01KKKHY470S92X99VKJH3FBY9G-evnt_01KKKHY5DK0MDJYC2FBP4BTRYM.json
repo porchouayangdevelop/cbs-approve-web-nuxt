@@ -1,0 +1,15 @@
+{
+  "eventType": "step_created",
+  "specVersion": 2,
+  "correlationId": "step_01KKKHY4E4S1XZD7EHC3SCT2ZB",
+  "eventData": {
+    "stepName": "step//./server/api/workflows/user-signup//sendVerificationEmail",
+    "input": {
+      "__type": "Uint8Array",
+      "data": "ZGV2bFt7ImFyZ3MiOjEsImNsb3N1cmVWYXJzIjotMSwidGhpc1ZhbCI6LTF9LFsyLDZdLHsiaWQiOjMsImZ1bGxOYW1lIjo0LCJlbWFpbCI6NX0sIjRjYjdiM2RiLWE0MjItNGVmNy1iZjA1LWM2YjFjODc2NDYzNiIsIlBvcmNob3VhIiwicG9yY2hvdWF5YW5nMjAxNkBnbWFpbC5jb20iLCJ2ZXJpZnk6NGNiN2IzZGItYTQyMi00ZWY3LWJmMDUtYzZiMWM4NzY0NjM2Il0="
+    }
+  },
+  "runId": "wrun_01KKKHY470S92X99VKJH3FBY9G",
+  "eventId": "evnt_01KKKHY5DK0MDJYC2FBP4BTRYM",
+  "createdAt": "2026-03-13T12:15:00.019Z"
+}

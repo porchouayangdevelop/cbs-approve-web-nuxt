@@ -1,0 +1,14 @@
+{
+  "eventType": "step_completed",
+  "specVersion": 2,
+  "correlationId": "step_01KKKDK9HFRV5EWMQ5X6Y77KAN",
+  "eventData": {
+    "result": {
+      "__type": "Uint8Array",
+      "data": "ZGV2bFt7ImlkIjoxLCJmdWxsTmFtZSI6MiwiZW1haWwiOjN9LCIzMWI0MDg0Yy0xYzFiLTQ4YjgtOTdhZi02NWI3OWYwYzMwMTkiLCJQb3JjaG91YSIsInBvcmNob3VheWFuZzIwMTZAZ21haWwuY29tIl0="
+    }
+  },
+  "runId": "wrun_01KKKDK9ACGWKXQ8SY7DFEE47C",
+  "eventId": "evnt_01KKKDKA0QBY5EFWV83N52ZXX8",
+  "createdAt": "2026-03-13T10:59:09.975Z"
+}

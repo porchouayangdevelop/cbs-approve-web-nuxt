@@ -1,0 +1,19 @@
+{
+  "eventType": "run_created",
+  "specVersion": 2,
+  "eventData": {
+    "deploymentId": "dpl_local@4.1.0-beta.43",
+    "workflowName": "workflow//./server/api/workflows/user-signup//handleUserSignup",
+    "input": {
+      "__type": "Uint8Array",
+      "data": "ZGV2bFtbMV0seyJmdWxsTmFtZSI6MiwiZW1haWwiOjMsInBhc3N3b3JkIjo0fSwiUG9yY2hvdWEiLCJwb3JjaG91YXlhbmcyMDE2QGdtYWlsLmNvbSIsIlBvckAxMjM0NTYiXQ=="
+    },
+    "executionContext": {
+      "traceCarrier": {},
+      "workflowCoreVersion": "4.2.0-beta.70"
+    }
+  },
+  "runId": "wrun_01KKKHGCWV81C5F4Y92WMFDT02",
+  "eventId": "evnt_01KKKHGCX1QN53AABT249WWYSE",
+  "createdAt": "2026-03-13T12:07:28.929Z"
+}

@@ -1,0 +1,14 @@
+{
+  "eventType": "step_completed",
+  "specVersion": 2,
+  "correlationId": "step_01KKKE94RB8JNQ6C4609KW86J4",
+  "eventData": {
+    "result": {
+      "__type": "Uint8Array",
+      "data": "ZGV2bC0x"
+    }
+  },
+  "runId": "wrun_01KKKE94J01E36JXHZX33SMCP6",
+  "eventId": "evnt_01KKKE95X00QGKXVK2X9WJXVAW",
+  "createdAt": "2026-03-13T11:11:06.656Z"
+}

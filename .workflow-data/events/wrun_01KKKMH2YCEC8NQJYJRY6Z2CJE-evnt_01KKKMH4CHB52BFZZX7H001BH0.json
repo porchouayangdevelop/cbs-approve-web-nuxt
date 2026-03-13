@@ -1,0 +1,11 @@
+{
+  "eventType": "wait_created",
+  "specVersion": 2,
+  "correlationId": "wait_01KKKMH3389CRZ6H5VDT7456DM",
+  "eventData": {
+    "resumeAt": "2026-03-14T13:00:18.691Z"
+  },
+  "runId": "wrun_01KKKMH2YCEC8NQJYJRY6Z2CJE",
+  "eventId": "evnt_01KKKMH4CHB52BFZZX7H001BH0",
+  "createdAt": "2026-03-13T13:00:18.705Z"
+}

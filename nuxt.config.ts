@@ -1,6 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  compatibilityDate: "2025-05-15",
+  compatibilityDate: "latest",
   devtools: { enabled: false },
   ssr: false,
 
@@ -30,6 +30,13 @@ export default defineNuxtConfig({
 
   // Add router configuration
   router: {},
+
+  routeRules: {
+    "/external-api/**": {
+      proxy: "https://api.t3pwa.com/**",
+    },
+  },
+
   experimental: {
     payloadExtraction: false,
   },
@@ -38,6 +45,7 @@ export default defineNuxtConfig({
   },
 
   runtimeConfig: {
+    resendApiKey: process.env.NUXT_RESEND_API_KEY,
     public: {
       auth_url: "",
       api_url: "",
@@ -56,6 +64,7 @@ export default defineNuxtConfig({
       ogImage: "",
       ogType: "website",
       ogUrl: "",
+      resend_api_key: "",
     },
   },
   plugins: [
@@ -64,6 +73,9 @@ export default defineNuxtConfig({
     "~/plugins/network-error.ts",
     "~/plugins/auth-init.ts",
     "~/plugins/token-monitoring.client.ts",
+    "~/plugins/loading-screen.client.ts",
+    "~/plugins/axios-loading.client.ts",
+    "~/plugins/spinner.ts",
   ],
   modules: [
     // '@nuxt/content',
@@ -74,22 +86,119 @@ export default defineNuxtConfig({
     "@nuxt/test-utils",
     "@nuxt/ui",
     "@pinia/nuxt",
-    "@vueuse/nuxt",
+    "@vueuse/nuxt", // '@nuxtjs/i18n',
     "nuxt-swiper",
-    "nuxt-lucide-icons", // '@nuxtjs/i18n'
+    "nuxt-lucide-icons",
     "@nuxtjs/color-mode",
-    "@nuxtjs/google-fonts",
+    "@nuxtjs/google-fonts", // '@planship/nuxt',
+    "@nuxt/a11y",
+    // "@nuxtjs/i18n",
+    "vue3-carousel-nuxt", // "@t3headless/nuxt-typo3",
+    "@nuxt/hints",
+    "dayjs-nuxt",
+    "nuxt-anime",
+    "nuxt-booster",
+    "nuxt-calendly",
+    "nuxt-headlessui",
+    "nuxt-processor",
+    "nuxt-ssr-api-logger",
+    "vue3-carousel-nuxt",
+    "workflow/nuxt",
+    "nuxt-ssr-lit",
+    "nuxt-charts",
+    "nuxt-resend",
   ],
   lucide: {
     namePrefix: "Icon",
   },
-  css: [
-    "~/assets/css/main.css",
-    "~/assets/css/google-fonts.css",
-    // '~/assets/css/variables.css', '~/assets/css/typography.css', '~/assets/css/scrollbar.css'
-  ],
+  css: ["~/assets/css/main.css", "~/assets/css/google-fonts.css"],
   colorMode: {
     classSuffix: "",
+  },
+
+  // i18n: {
+  //   locales: [
+  //     {
+  //       code: "la",
+  //       name: "Lao",
+  //     },
+  //     {
+  //       code: "en",
+  //       name: "English",
+  //     },
+  //   ],
+  // },
+
+  booster: {
+    detection: {
+      performance: true,
+      browserSupport: true,
+    },
+
+    performanceMetrics: {
+      device: {
+        hardwareConcurrency: { min: 2, max: 48 },
+        deviceMemory: { min: 2 },
+      },
+      timing: {
+        fcp: 800,
+        dcl: 1200,
+      },
+    },
+
+    // targetFormats: ["webp", "avif", "jpg | jpeg | png | gif"],
+
+    lazyOffset: {
+      component: "0%",
+      asset: "0%",
+    },
+
+    optimizeSSR: {
+      cleanPrefetches: true,
+      cleanPreloads: true,
+      inlineStyles: true,
+    },
+  },
+
+  image: {
+    screens: {
+      default: 320,
+      xxs: 480,
+      xs: 576,
+      sm: 768,
+      md: 996,
+      lg: 1200,
+      xl: 1367,
+      xxl: 1600,
+      "4k": 1921,
+    },
+
+    domains: ["img.youtube.com", "i.vimeocdn.com"],
+
+    alias: {
+      youtube: "https://img.youtube.com",
+      vimeo: "https://i.vimeocdn.com",
+    },
+  },
+
+  a11y: {
+    // Enable/disable the module (default: true in dev mode)
+    enabled: true,
+
+    // Auto-highlight all violations when detected
+    defaultHighlight: false,
+
+    // Log violations to browser console
+    logIssues: true,
+
+    // Configure axe-core
+    axe: {
+      // axe-core configuration options
+      options: {},
+
+      // axe-core run options
+      runOptions: {},
+    },
   },
 
   fonts: {
@@ -103,12 +212,12 @@ export default defineNuxtConfig({
   googleFonts: {
     download: false,
     base64: true,
-    outputDir: "assets",
+    outputDir: "app/assets",
     overwriting: true,
     inject: false,
     preload: true,
-    stylePath: "css/google-fonts.css",
-    fontsDir: "assets/fonts",
+    stylePath: "/assets/css/google-fonts.css",
+    fontsDir: "/assets/fonts",
     fontsPath: "fonts",
     families: {
       Roboto: true,
@@ -133,44 +242,6 @@ export default defineNuxtConfig({
       ],
     },
   },
-
-  // i18n: {
-  //   locales: [
-  //     {
-  //       code: 'en',
-  //       name: 'English',
-  //       file: 'en.json',
-  //       iso: 'en-US'
-  //     },
-  //     {
-  //       code: 'lo',
-  //       name: 'ລາວ',
-  //       file: 'lo.json',
-  //       iso: 'lo-LA'
-  //     }
-  //   ],
-  //   bundle: {
-  //     optimizeTranslationDirective: false,
-  //   },
-  //   lazy: true,
-  //   langDir: '../locales', // This should point to your locales directory
-  //   defaultLocale: 'en',
-  //   strategy: 'prefix_except_default',
-  //   detectBrowserLanguage: {
-  //     useCookie: true,
-  //     cookieKey: 'i18n_redirected',
-  //     cookieSecure: true,
-  //     // cookieSameSite: 'lax',
-  //     redirectOn: 'root',
-  //     alwaysRedirect: false,
-  //     fallbackLocale: 'en'
-  //   },
-  //   compilation: {
-  //     strictMessage: false // Allow missing translations
-  //   },
-  //   debug: process.env.NODE_ENV === 'development',
-  //   vueI18n: '../i18n.config.ts' // Optional: for advanced configuration
-  // },
 
   vite: {
     optimizeDeps: {

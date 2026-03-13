@@ -1,0 +1,4 @@
+ssr=false
+devtools.enabled=true
+modules.0="@nuxt/image"
+setups.@nuxt/test-utils="4.0.0"

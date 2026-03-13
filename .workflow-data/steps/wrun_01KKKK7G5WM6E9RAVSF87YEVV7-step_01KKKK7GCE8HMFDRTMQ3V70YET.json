@@ -1,0 +1,20 @@
+{
+  "runId": "wrun_01KKKK7G5WM6E9RAVSF87YEVV7",
+  "stepId": "step_01KKKK7GCE8HMFDRTMQ3V70YET",
+  "stepName": "step//./server/api/workflows/user-signup//sendVerificationEmail",
+  "status": "completed",
+  "input": {
+    "__type": "Uint8Array",
+    "data": "ZGV2bFt7ImFyZ3MiOjEsImNsb3N1cmVWYXJzIjotMSwidGhpc1ZhbCI6LTF9LFsyLDZdLHsiaWQiOjMsImZ1bGxOYW1lIjo0LCJlbWFpbCI6NX0sImQ2OTQ5NzFhLWVkMzEtNGE5MC05ZTcxLWM0MGNjOWEwNDMzYSIsIlBvcmNob3VhIiwicG9yY2hvdWF5YW5nMjAxNkBnbWFpbC5jb20iLCJ2ZXJpZnk6ZDY5NDk3MWEtZWQzMS00YTkwLTllNzEtYzQwY2M5YTA0MzNhIl0="
+  },
+  "attempt": 1,
+  "startedAt": "2026-03-13T12:37:36.247Z",
+  "createdAt": "2026-03-13T12:37:35.687Z",
+  "updatedAt": "2026-03-13T12:37:36.255Z",
+  "specVersion": 2,
+  "output": {
+    "__type": "Uint8Array",
+    "data": "ZGV2bC0x"
+  },
+  "completedAt": "2026-03-13T12:37:36.255Z"
+}

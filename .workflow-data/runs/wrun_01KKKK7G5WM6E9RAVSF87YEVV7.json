@@ -1,0 +1,18 @@
+{
+  "runId": "wrun_01KKKK7G5WM6E9RAVSF87YEVV7",
+  "deploymentId": "dpl_local@4.1.0-beta.43",
+  "workflowName": "workflow//./server/api/workflows/user-signup//handleUserSignup",
+  "specVersion": 2,
+  "executionContext": {
+    "traceCarrier": {},
+    "workflowCoreVersion": "4.2.0-beta.70"
+  },
+  "input": {
+    "__type": "Uint8Array",
+    "data": "ZGV2bFtbMV0seyJmdWxsTmFtZSI6MiwiZW1haWwiOjMsInBhc3N3b3JkIjo0fSwiUG9yY2hvdWEiLCJwb3JjaG91YXlhbmcyMDE2QGdtYWlsLmNvbSIsIlBvckAxMjM0NTYiXQ=="
+  },
+  "createdAt": "2026-03-13T12:37:34.530Z",
+  "status": "running",
+  "startedAt": "2026-03-13T12:37:34.734Z",
+  "updatedAt": "2026-03-13T12:37:34.734Z"
+}

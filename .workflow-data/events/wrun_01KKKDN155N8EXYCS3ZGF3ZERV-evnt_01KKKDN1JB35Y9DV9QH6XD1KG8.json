@@ -1,0 +1,15 @@
+{
+  "eventType": "step_created",
+  "specVersion": 2,
+  "correlationId": "step_01KKKDN1CYMP50AB01JDH7BW0V",
+  "eventData": {
+    "stepName": "step//./server/api/workflows/user-signup//createUser",
+    "input": {
+      "__type": "Uint8Array",
+      "data": "ZGV2bFt7ImFyZ3MiOjEsImNsb3N1cmVWYXJzIjotMSwidGhpc1ZhbCI6LTF9LFsyXSx7ImZ1bGxOYW1lIjozLCJlbWFpbCI6NCwicGFzc3dvcmQiOjV9LCJQb3JjaG91YSIsInBvcmNob3VheWFuZzIwMTZAZ21haWwuY29tIiwiUG9yQDEyMzQ1NiJd"
+    }
+  },
+  "runId": "wrun_01KKKDN155N8EXYCS3ZGF3ZERV",
+  "eventId": "evnt_01KKKDN1JB35Y9DV9QH6XD1KG8",
+  "createdAt": "2026-03-13T11:00:06.859Z"
+}

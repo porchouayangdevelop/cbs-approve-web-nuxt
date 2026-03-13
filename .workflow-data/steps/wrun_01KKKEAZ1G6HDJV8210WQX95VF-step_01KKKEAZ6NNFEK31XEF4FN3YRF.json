@@ -1,0 +1,20 @@
+{
+  "runId": "wrun_01KKKEAZ1G6HDJV8210WQX95VF",
+  "stepId": "step_01KKKEAZ6NNFEK31XEF4FN3YRF",
+  "stepName": "step//./server/api/workflows/user-signup//createUser",
+  "status": "completed",
+  "input": {
+    "__type": "Uint8Array",
+    "data": "ZGV2bFt7ImFyZ3MiOjEsImNsb3N1cmVWYXJzIjotMSwidGhpc1ZhbCI6LTF9LFsyXSx7ImZ1bGxOYW1lIjozLCJlbWFpbCI6NCwicGFzc3dvcmQiOjV9LCJQb3JjaG91YSIsInBvcmNob3VheWFuZzIwMTZAZ21haWwuY29tIiwiUG9yQDEyMzQ1NiJd"
+  },
+  "attempt": 1,
+  "startedAt": "2026-03-13T11:12:05.854Z",
+  "createdAt": "2026-03-13T11:12:05.507Z",
+  "updatedAt": "2026-03-13T11:12:05.862Z",
+  "specVersion": 2,
+  "output": {
+    "__type": "Uint8Array",
+    "data": "ZGV2bFt7ImlkIjoxLCJmdWxsTmFtZSI6MiwiZW1haWwiOjN9LCI3NTI3YzUzYS04MTBiLTQ0ZTQtOTU2MS1jOGNhZDBiNWEzZmQiLCJQb3JjaG91YSIsInBvcmNob3VheWFuZzIwMTZAZ21haWwuY29tIl0="
+  },
+  "completedAt": "2026-03-13T11:12:05.862Z"
+}
