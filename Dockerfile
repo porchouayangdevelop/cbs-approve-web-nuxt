@@ -58,7 +58,7 @@ COPY --from=builder --chown=nuxtjs:nodejs /app/package.json /app/package.json
 USER nuxtjs
 
 # Expose the port the app runs on
-EXPOSE 3000
+EXPOSE 5000
 
 # Health check
 HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \

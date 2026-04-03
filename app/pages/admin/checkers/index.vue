@@ -60,7 +60,7 @@
 
 <script setup lang="ts">
 import { useSystemUserStore } from "~/store/systemUserStore";
-import DataTable from "~/app/components/common/DataTables.vue";
+import DataTable from "@/components/common/DataTables.vue";
 
 definePageMeta({
   layout: "admin-session",

@@ -69,7 +69,7 @@
 </template>
 
 <script setup lang="ts">
-import DataUtable from "~/app/components/common/DataUtable.vue";
+import DataUtable from "@/components/common/DataUtable.vue";
 
 definePageMeta({
   layout: "admin-session",

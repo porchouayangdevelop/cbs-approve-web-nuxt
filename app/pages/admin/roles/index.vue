@@ -9,7 +9,7 @@ import type { TableColumn, DropdownMenuItem } from "@nuxt/ui";
 import type { Column, getPaginationRowModel } from "@tanstack/vue-table";
 import { useClipboard } from "@vueuse/core";
 import { useSystemUserStore } from "~/store/systemUserStore";
-import LoadingProgressCircle from "~/app/components/modals/LoadingProgressCircle.vue";
+import LoadingProgressCircle from "@/components/modals/LoadingProgressCircle.vue";
 
 type Role = {
   id: string;
